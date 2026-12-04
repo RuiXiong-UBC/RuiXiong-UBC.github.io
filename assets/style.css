@@ -546,8 +546,9 @@ html:lang(zh-CN) .cv-block-head h3, html:lang(zh-CN) .part-head h2 { letter-spac
 /* home: certificates & honors as one short row each */
 .entry.entry--mini { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 20px; }
 .entry--mini + .entry--mini::before { left: 70px; }
-.mini-logo { width: 36px; height: 36px; display: grid; place-items: center; padding: 4px; border-radius: 10px; background: #fff; box-shadow: inset 0 0 0 1px var(--hair); color: var(--accent); font-size: 18px; line-height: 0; }
-.mini-logo img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+.mini-logo { position: relative; overflow: hidden; width: 36px; height: 36px; display: grid; place-items: center; padding: 4px; border-radius: 10px; background: #fff; box-shadow: inset 0 0 0 1px var(--hair); color: var(--accent); font-size: 18px; line-height: 0; }
+/* logos fill the box's inner area (inside the padding), so tall ones like the UBC crest never spill out */
+.mini-logo img, .entry-logo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: inherit; box-sizing: border-box; object-fit: contain; }
 .entry--mini .entry-title { font-size: 15px; letter-spacing: -0.01em; }
 .entry--mini .entry-org { margin-top: 1px; font-size: 13px; }
 .mini-time { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -585,6 +586,8 @@ html:lang(zh-CN) .cv-block-head h3, html:lang(zh-CN) .part-head h2 { letter-spac
 .entry.no-logo { grid-template-columns: minmax(0, 1fr); }
 .entry-body { min-width: 0; }
 .entry-logo {
+  position: relative;
+  overflow: hidden;
   width: 72px;
   height: 72px;
   display: grid;
@@ -594,7 +597,6 @@ html:lang(zh-CN) .cv-block-head h3, html:lang(zh-CN) .part-head h2 { letter-spac
   background: #fff;
   box-shadow: inset 0 0 0 1px var(--hair);
 }
-.entry-logo img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
 @media (max-width: 600px) {
   .entry { grid-template-columns: minmax(0, 1fr) 52px; gap: 14px; padding: 18px; }
   .entry + .entry::before { left: 18px; }
