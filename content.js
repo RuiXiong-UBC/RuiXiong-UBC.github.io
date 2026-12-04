@@ -121,7 +121,7 @@ window.SITE = {
                 "en": "2025.09-2029.05"
               },
               "title": {
-                "zh": "生物医学工程，应用科学学士(B.A.Sc)",
+                "zh": "生物医学工程，应用科学学士(B.A.Sc.)",
                 "en": "Bachelor of Applied Science in Biomedical Engineering"
               },
               "org": {
