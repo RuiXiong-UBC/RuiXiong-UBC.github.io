@@ -549,10 +549,13 @@ html:lang(zh-CN) .cv-block-head h3, html:lang(zh-CN) .part-head h2 { letter-spac
 .entry--compact .entry-links { position: relative; z-index: 2; }
 .entry:has(.entry-link):hover .entry-title { color: var(--accent); }
 .is-admin .entry-link { display: none; }
-/* arriving from the home page: the entry lands below the nav bar and glows yellow for a moment */
+/* arriving from the home page: the entry lands below the nav bar inside a bright yellow frame that fades away */
 .entry[id] { scroll-margin-top: 84px; }
-.entry:target { animation: entry-arrive 2.6s var(--ease); }
-@keyframes entry-arrive { 0%, 35% { background: rgba(246, 197, 68, 0.2); } 100% { background: transparent; } }
+.entry:target { border-radius: 20px; animation: entry-arrive 3s ease-out both; }
+@keyframes entry-arrive {
+  0%, 30% { box-shadow: inset 0 0 0 2px var(--yellow), inset 0 0 0 5px rgba(246, 197, 68, 0.22); }
+  100% { box-shadow: inset 0 0 0 2px rgba(246, 197, 68, 0), inset 0 0 0 5px rgba(246, 197, 68, 0); }
+}
 .entry--compact .chip { padding: 4px 10px; font-size: 13px; }
 
 /* ---------- entries (sub-pages): iOS inset grouped lists ---------- */
