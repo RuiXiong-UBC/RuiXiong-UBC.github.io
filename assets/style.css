@@ -380,6 +380,14 @@ main > .hero--page { flex: 1 0 auto; }
 .entry--compact .entry-title { font-size: 17px; }
 .entry--compact .entry-time { margin-bottom: 2px; }
 .entry--compact .entry-authors { margin-top: 2px; }
+/* home: certificates & honors as one short row each */
+.entry.entry--mini { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 20px; }
+.entry--mini + .entry--mini::before { left: 70px; }
+.mini-logo { width: 36px; height: 36px; display: grid; place-items: center; padding: 4px; border-radius: 9px; background: var(--bg); color: var(--accent); font-size: 18px; line-height: 0; }
+.mini-logo img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+.entry--mini .entry-title { font-size: 15px; letter-spacing: -0.01em; }
+.entry--mini .entry-org { margin-top: 1px; font-size: 13px; }
+.mini-time { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .entry--compact .entry-links { margin-top: 8px; }
 .entry--compact .chip { padding: 4px 10px; font-size: 13px; }
 

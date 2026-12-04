@@ -24,6 +24,7 @@ html.adm-locked { overflow: hidden; }
   letter-spacing: 0;
   text-transform: none;
 }
+.is-admin .entry.entry--mini { padding-right: 132px; }   /* room for the edit buttons, keep the date visible */
 .hero-card > .adm-tools { top: auto; bottom: 100%; right: 0; margin-bottom: 8px; }
 .adm-tools--row {
   position: static;

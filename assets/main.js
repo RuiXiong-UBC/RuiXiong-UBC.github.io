@@ -321,10 +321,28 @@
       "</div>" + logo + "</article>";
   }
 
+  // 一行一项：小图标、名称、颁发机构 · 类别 · 阶段，时间靠右
+  function miniHTML(it, path) {
+    var sub = [t(it.org), t(KINDS[it.kind]), t(STAGES[it.stage])].filter(Boolean).join(" · ");
+    return '<article class="entry entry--mini" data-edit="' + path + '">' +
+      '<div class="mini-logo">' + (it.logo
+        ? '<img src="' + esc(it.logo) + '" alt="' + esc(plain(t(it.org) || t(it.title))) + '" loading="lazy">'
+        : icon("honors")) + "</div>" +
+      '<div class="entry-body"><h4 class="entry-title">' + t(it.title) + "</h4>" +
+        (sub ? '<p class="entry-org">' + sub + "</p>" : "") + "</div>" +
+      (it.time ? '<span class="mini-time">' + t(it.time) + "</span>" : "") + "</article>";
+  }
+
   function blockHTML(id) {
     var s = SECTIONS[id];
     var multi = partsOf(id).length > 1;
     var groups = partsOf(id).map(function (k) {
+      // 按年份排序的部分（证书与荣誉）：主页上不分年份，合成一张紧凑的列表
+      if (BY_YEAR[k]) {
+        var rows = viewGroups(k).reduce(function (all, g) { return all.concat(g.entries); }, [])
+          .map(function (e) { return miniHTML(e.it, e.path); }).join("");
+        return rows ? '<div class="group-list">' + rows + "</div>" : "";
+      }
       return viewGroups(k).map(function (g) {
         var items = g.entries.map(function (e) { return compactHTML(e.it, e.path); }).join("");
         if (!items) return "";
