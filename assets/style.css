@@ -250,17 +250,6 @@ main > .hero--page { flex: 1 0 auto; }
 }
 html:lang(zh-CN) .hero-name { letter-spacing: 0.08em; }
 .hero--page .hero-name { font-size: clamp(34px, 6vw, 56px); }
-/* hairline + yellow dot under the name: quiet, Japanese-poster style */
-.hero-name::after {
-  content: "";
-  display: block;
-  width: 96px;
-  height: 9px;
-  margin: 20px auto 0;
-  background:
-    radial-gradient(circle at center, var(--yellow) 3.5px, rgba(246, 197, 68, 0.3) 4px, rgba(246, 197, 68, 0.3) 6px, transparent 6.5px),
-    linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)) center / 100% 1px no-repeat;
-}
 .hero-tag {
   margin: 16px auto 0;
   max-width: 34em;
