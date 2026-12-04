@@ -6,8 +6,8 @@ window.SITE = {
     "en": "Rui Xiong"
   },
   "tagline": {
-    "zh": "关注脑机接口与医疗机器人中的传感、建模与控制系统",
-    "en": "Sensing, Modeling and Control for Brain-Computer Interfaces and Medical Robotics"
+    "zh": "关注脑机接口中的微传感与神经计算",
+    "en": "Microsensing and neural computation for brain–computer interfaces"
   },
   "lastUpdated": "2026.11",
   "background": "images/uploads/mwkcwd53-1.jpg",
@@ -50,16 +50,16 @@ window.SITE = {
     },
     "text": [
       {
-        "zh": "加拿大不列颠哥伦比亚大学（UBC）生物医学工程本科在读。我关注从神经信号到机器人动作的完整闭环：传感器如何采集脑电、力与位移等信号，如何从这些信号中理解出意图，以及如何为机器人系统建模、设计控制策略，让它安全可靠地执行。",
-        "en": "I'm an undergraduate in Biomedical Engineering at the University of British Columbia. I'm interested in the full loop from neural signals to robot motion: how sensors capture EEG, force and displacement signals, how intent can be decoded from them, and how to model a robotic system and design its control so that it acts safely and reliably."
+        "zh": "加拿大不列颠哥伦比亚大学（UBC）生物医学工程本科在读。我关注脑机接口中的微传感与神经计算：如何用微型传感器更精准地采集脑电等神经信号，如何从信号中解码出人的意图，以及如何让解码结果安全可靠地驱动康复与医疗机器人等外部设备。",
+        "en": "I'm an undergraduate in Biomedical Engineering at the University of British Columbia (UBC). I'm interested in microsensing and neural computation for brain–computer interfaces: how miniaturized sensors can capture EEG and other neural signals more precisely, how a person's intent can be decoded from those signals, and how that output can safely and reliably drive external devices such as rehabilitation and medical robots."
       },
       {
-        "zh": "曾参与便携式电子内窥镜产品的研发与测试，覆盖成像评估、临床需求转化和软件迭代等环节，并完成一项软件著作权申请。目前正在学习动态系统建模与控制理论，以及嵌入式开发。",
-        "en": "I have been involved in the development and testing of a portable electronic endoscope, covering imaging evaluation, translating clinical needs into product requirements, and software iteration, and I filed a software copyright registration application. I am currently learning dynamic system modeling and control theory, as well as embedded systems development."
+        "zh": "曾在医疗器械公司参与便携式电子内窥镜的研发与测试，负责成像质量评估，将医生需求转化为软件功能并推动多轮迭代，还独立撰写并提交了一项软件著作权申请。目前在学习微传感器原理、机器学习与生物信号处理。",
+        "en": "At a medical device company, I contributed to the R&D and testing of a portable electronic endoscope, covering imaging quality evaluation and turning clinicians' requests into software features through iterative testing. I also independently drafted and submitted a software copyright application. I'm currently studying microsensor principles, machine learning and biosignal processing."
       },
       {
-        "zh": "学习之外，我也长期关注建筑设计，尤其感兴趣特殊的几何形体如何与光线、空间产生联系，以及大体量建筑的未来感设计。",
-        "en": "Outside of my studies, I have long been interested in architectural design, particularly in how unusual geometric forms interact with light and space, and in futuristic design for large-scale buildings."
+        "zh": "学习之外，我长期关注建筑设计，尤其着迷于特殊的几何形体如何与光线、空间产生联系，以及大体量建筑的未来感设计。",
+        "en": "Outside of my studies, I've long been drawn to architecture, especially how unusual geometric forms interact with light and space, and the futuristic design of large-scale buildings."
       }
     ],
     "info": [
@@ -118,7 +118,7 @@ window.SITE = {
             {
               "time": "2025.09-2029.05",
               "title": {
-                "zh": "生物医学工程，应用科学学士",
+                "zh": "生物医学工程，应用科学学士(B.A.Sc)",
                 "en": "Bachelor of Applied Science in Biomedical Engineering"
               },
               "org": {
