@@ -29,7 +29,9 @@ window.SITE = {
       "label": {
         "zh": "领英",
         "en": "LinkedIn"
-      }
+      },
+      "text": "rui-xiong",
+      "url": "https://linkedin.com/in/rui-xiong-a976ba385"
     }
   ],
   "about": {
