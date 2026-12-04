@@ -116,7 +116,10 @@ window.SITE = {
           "title": "",
           "items": [
             {
-              "time": "2025.09-2029.05",
+              "time": {
+                "zh": "2025.09-2029.05（预计）",
+                "en": "2025.09-2029.05"
+              },
               "title": {
                 "zh": "生物医学工程，应用科学学士(B.A.Sc)",
                 "en": "Bachelor of Applied Science in Biomedical Engineering"
@@ -141,9 +144,6 @@ window.SITE = {
                 },
                 {
                   "src": "images/uploads/mwkam7go-2.jpg"
-                },
-                {
-                  "src": "images/uploads/mwkcvmon-2.jpg"
                 },
                 {
                   "src": "images/uploads/mwkcvmon-3.jpg"
