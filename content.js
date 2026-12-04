@@ -10,7 +10,7 @@ window.SITE = {
     "en": "Microsensing and neural computation for brain–computer interfaces"
   },
   "lastUpdated": "2026.11",
-  "background": "images/uploads/mwkcwd53-1.jpg",
+  "background": "images/uploads/mx8nc3q0-1.jpg",
   "contacts": [
     {
       "label": {
