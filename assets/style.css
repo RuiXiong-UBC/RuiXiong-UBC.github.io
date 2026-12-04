@@ -322,6 +322,13 @@ html:lang(zh-CN) .hero-name { letter-spacing: 0.08em; }
   background: rgba(40, 52, 70, 0.16);
 }
 .sheet--gray { background: var(--sheet-gray); }
+/* sub-pages: a thinner frost, so the page photo stays faintly visible behind the content */
+.hero--page + .sheet {
+  background: rgba(238, 241, 245, 0.58);
+  -webkit-backdrop-filter: saturate(150%) blur(22px);
+  backdrop-filter: saturate(150%) blur(22px);
+}
+.hero--page + .sheet .group-list { background: rgba(255, 255, 255, 0.8); }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .sheet { background: #fafbfc; }
   .sheet--gray { background: var(--bg); }
