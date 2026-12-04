@@ -305,13 +305,20 @@
   }
 
   /* ---------- 主页简历：四个部分依次展开的核心内容（不含段落、图片等细节） ---------- */
-  function compactHTML(it, path) {
+  // 每个条目在子页面上的锚点，例如 sections.experience.groups.0.items.1 → item-groups-0-items-1
+  function anchorOf(path) { return "item-" + path.split(".").slice(2).join("-"); }
+  // 盖住整条的透明链接：点条目任意位置都跳到子页面里对应的详细介绍
+  function entryLink(href, it) {
+    return href ? '<a class="entry-link" href="' + href + '" aria-label="' + esc(plain(t(it.title))) + '"></a>' : "";
+  }
+
+  function compactHTML(it, path, href) {
     var meta = it.authors || it.venue ? [t(it.venue)] : [t(it.org), t(it.location)];
     meta = meta.filter(Boolean).map(function (x) { return "<span>" + x + "</span>"; }).join("");
     var logo = it.logo
       ? '<div class="entry-logo"><img src="' + esc(it.logo) + '" alt="' + esc(plain(t(it.org) || t(it.title))) + '" loading="lazy"></div>'
       : "";
-    return '<article class="entry entry--compact' + (logo ? "" : " no-logo") + '" data-edit="' + path + '"><div class="entry-body">' +
+    return '<article class="entry entry--compact' + (logo ? "" : " no-logo") + '" data-edit="' + path + '">' + entryLink(href, it) + '<div class="entry-body">' +
       (it.time ? '<p class="entry-time">' + t(it.time) + "</p>" : "") +
       '<h4 class="entry-title">' + t(it.title) + "</h4>" +
       (it.authors ? '<p class="entry-authors">' + t(it.authors) + "</p>" : "") +
@@ -322,9 +329,9 @@
   }
 
   // 一行一项：小图标、名称、颁发机构 · 类别 · 阶段，时间靠右
-  function miniHTML(it, path) {
+  function miniHTML(it, path, href) {
     var sub = [t(it.org), t(KINDS[it.kind]), t(STAGES[it.stage])].filter(Boolean).join(" · ");
-    return '<article class="entry entry--mini" data-edit="' + path + '">' +
+    return '<article class="entry entry--mini" data-edit="' + path + '">' + entryLink(href, it) +
       '<div class="mini-logo">' + (it.logo
         ? '<img src="' + esc(it.logo) + '" alt="' + esc(plain(t(it.org) || t(it.title))) + '" loading="lazy">'
         : icon("honors")) + "</div>" +
@@ -336,15 +343,16 @@
   function blockHTML(id) {
     var s = SECTIONS[id];
     var multi = partsOf(id).length > 1;
+    function href(e) { return id + ".html#" + anchorOf(e.path); }
     var groups = partsOf(id).map(function (k) {
       // 按年份排序的部分（证书与荣誉）：主页上不分年份，合成一张紧凑的列表
       if (BY_YEAR[k]) {
         var rows = viewGroups(k).reduce(function (all, g) { return all.concat(g.entries); }, [])
-          .map(function (e) { return miniHTML(e.it, e.path); }).join("");
+          .map(function (e) { return miniHTML(e.it, e.path, href(e)); }).join("");
         return rows ? '<div class="group-list">' + rows + "</div>" : "";
       }
       return viewGroups(k).map(function (g) {
-        var items = g.entries.map(function (e) { return compactHTML(e.it, e.path); }).join("");
+        var items = g.entries.map(function (e) { return compactHTML(e.it, e.path, href(e)); }).join("");
         if (!items) return "";
         // 合并的页面里，没写分组标题的就用「出版物」「项目」当标题
         var title = g.title || (multi ? ui(k) : "");
@@ -379,7 +387,7 @@
     var logo = it.logo
       ? '<div class="entry-logo"><img src="' + esc(it.logo) + '" alt="' + esc(plain(t(it.org) || t(it.title))) + '" loading="lazy"></div>'
       : "";
-    return '<article class="entry' + (logo ? "" : " no-logo") + '" data-edit="' + path + '"><div class="entry-body">' + body + "</div>" + logo + "</article>";
+    return '<article class="entry' + (logo ? "" : " no-logo") + '" id="' + anchorOf(path) + '" data-edit="' + path + '"><div class="entry-body">' + body + "</div>" + logo + "</article>";
   }
 
   function sectionHTML(id) {

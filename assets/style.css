@@ -542,6 +542,17 @@ html:lang(zh-CN) .cv-block-head h3, html:lang(zh-CN) .part-head h2 { letter-spac
 .entry--mini .entry-org { margin-top: 1px; font-size: 13px; }
 .mini-time { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .entry--compact .entry-links { margin-top: 8px; }
+/* home rows open the matching entry on the sub-page; links inside the row stay clickable on top */
+.entry-link { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.entry-link:hover { text-decoration: none; }
+.entry-link:focus-visible { outline-offset: -3px; border-radius: 14px; }
+.entry--compact .entry-links { position: relative; z-index: 2; }
+.entry:has(.entry-link):hover .entry-title { color: var(--accent); }
+.is-admin .entry-link { display: none; }
+/* arriving from the home page: the entry lands below the nav bar and glows yellow for a moment */
+.entry[id] { scroll-margin-top: 84px; }
+.entry:target { animation: entry-arrive 2.6s var(--ease); }
+@keyframes entry-arrive { 0%, 35% { background: rgba(246, 197, 68, 0.2); } 100% { background: transparent; } }
 .entry--compact .chip { padding: 4px 10px; font-size: 13px; }
 
 /* ---------- entries (sub-pages): iOS inset grouped lists ---------- */
