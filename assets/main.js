@@ -267,11 +267,11 @@
       : "";
     var cards = sectionIds().map(function (id) {
       var s = SECTIONS[id];
-      return '<a class="cv-card" href="#' + id + '" data-edit="sections.' + id + '">' +
+      return '<a class="cv-card" href="' + id + '.html" data-edit="sections.' + id + '">' +
         '<span class="cv-icon">' + icon(id) + "</span>" +
         "<h3>" + t(s.title) + "</h3>" +
         "<p>" + t(s.summary) + "</p>" +
-        '<span class="cv-meta"><span>' + count(countItems(id)) + "</span><span>" + ui("open") + icon("down") + "</span></span></a>";
+        '<span class="cv-meta"><span>' + count(countItems(id)) + "</span><span>" + ui("open") + icon("arrow") + "</span></span></a>";
     }).join("");
     var blocks = sectionIds().map(blockHTML).join("");
     var banner = cv.bannerImage ? ' style="background-image:url(&quot;' + esc(cv.bannerImage) + '&quot;)"' : "";
