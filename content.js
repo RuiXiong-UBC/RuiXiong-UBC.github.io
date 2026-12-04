@@ -462,7 +462,7 @@ window.SITE = {
         "zh": "论文与项目的简介，完整代码和资料见 GitHub",
         "en": "Papers and projects in brief. Code and details are on GitHub."
       },
-      "heroImage": "images/uploads/mwkcvmon-5.jpg",
+      "heroImage": "images/uploads/mx8ntxqb-1.jpg",
       "github": "https://github.com/RuiXiong-UBC",
       "groups": [
         {
