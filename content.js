@@ -40,13 +40,13 @@ window.SITE = {
       "en": "About Rui"
     },
     "subtitle": {
-      "zh": "UBC 生物医学工程本科在读 · 神经信号与微系统传感 · 脑机接口与机器人控制",
-      "en": "Biomedical Engineering Undergraduate at UBC · Neural Signals & Microsystem Sensing · BCI and Robot Control"
+      "zh": "UBC 生物医学工程本科在读 · 神经信号与微系统传感",
+      "en": "Biomedical Engineering Undergraduate at UBC · Neural Signals & Microsystem Sensing"
     },
     "photo": "images/rui.jpg",
     "photoCaption": {
-      "zh": "熊瑞在北温哥华",
-      "en": "Rui in North Van"
+      "zh": "熊瑞",
+      "en": "Rui"
     },
     "text": [
       {
@@ -86,9 +86,6 @@ window.SITE = {
       },
       {
         "src": "images/uploads/mwkf4cgh-2.jpg"
-      },
-      {
-        "src": "images/uploads/mwkf4cgh-3.jpg"
       }
     ]
   },
