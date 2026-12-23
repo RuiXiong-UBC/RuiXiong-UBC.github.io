@@ -208,15 +208,6 @@ window.SITE = {
                   "en": "This internship gave me insight into the steps between a prototype and a device used in clinical practice: designing experiments to verify performance metrics, using data to define problems clearly, collaborating efficiently with external teams, and turning user requests into verifiable, deliverable features. I aim to further strengthen my skills in experiment design, data analysis, and translating user needs into verifiable technical specifications."
                 }
               ],
-              "images": [
-                {
-                  "src": "images/intern_work/CIBEXPO.jpg",
-                  "caption": {
-                    "zh": "第70届中国（上海）国际美博会",
-                    "en": "70th China (Shanghai) International Beauty Expo (CIBE)"
-                  }
-                }
-              ],
               "url": "https://www.sunlandmedical.com/",
               "bullets": [
                 {
