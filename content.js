@@ -211,16 +211,16 @@ window.SITE = {
               "url": "https://www.sunlandmedical.com/",
               "bullets": [
                 {
-                  "zh": "摄像头升级成像评估：测试样机的分辨率、色彩与实景成像，撰写量化报告",
-                  "en": "Camera upgrade: quantified resolution, color and real-scene imaging quality"
+                  "zh": "摄像头升级成像评估：用分辨率测试卡检验样机清晰度，并测试色彩还原与实景成像，撰写量化报告",
+                  "en": "Camera upgrade: tested sharpness with a resolution chart, plus color and real-scene imaging, and wrote quantitative reports"
                 },
                 {
-                  "zh": "多模式拍照延迟测试：反复测试四种成像模式，跟进软件公司优化至延迟改善",
-                  "en": "Capture latency: tested four modes and worked with the vendor to reduce it"
+                  "zh": "多模式拍照延迟测试：在无滤镜、蓝光、绿光、NBI 四种模式下测试延迟，每次软硬件改动后复测，跟进软件公司至延迟改善",
+                  "en": "Capture latency: tested no-filter, blue, green and NBI modes, retesting after each hardware or software change until the vendor reduced latency"
                 },
                 {
-                  "zh": "NBI 色彩调校：参与画面由偏荧光蓝转偏棕色调的测试，收集医生反馈",
-                  "en": "NBI color tuning: tested the blue-to-brown shift and gathered physician feedback"
+                  "zh": "NBI 色彩调校：测试窄带成像（NBI）画面由偏荧光蓝调为偏棕色的效果，收集医生反馈",
+                  "en": "NBI color tuning: tested the narrow-band imaging shift from fluorescent blue to brownish and gathered physician feedback"
                 },
                 {
                   "zh": "Windows 端视频拖拽：将医生需求写成需求文档，经多轮测试推动上线",
@@ -271,16 +271,16 @@ window.SITE = {
               ],
               "bullets": [
                 {
-                  "zh": "项目资料翻译：协助翻译沙特配网数字化智能环网柜项目资料",
-                  "en": "Translation: assisted with documents for a Saudi power distribution project"
+                  "zh": "技术文档翻译：协助翻译沙特配网智能环网柜（RMU）项目的技术文档，涉及设备与配电网数字化内容",
+                  "en": "Technical translation: assisted with technical documents for a Saudi smart ring main unit (RMU) project, covering equipment and grid digitalization"
                 },
                 {
-                  "zh": "资料整理：分类归档项目文件，便于团队查阅",
-                  "en": "Documentation: sorted, archived and organized project files for team reference"
+                  "zh": "工程文档管理：分类、归档项目技术文件，便于团队查阅与日常沟通",
+                  "en": "Engineering documentation: sorted and archived project technical files for team reference and daily communication"
                 },
                 {
-                  "zh": "团队协作：配合团队日常工作，按要求完成资料任务",
-                  "en": "Team support: assisted with daily tasks and document-related assignments"
+                  "zh": "配电技术学习：在翻译中了解智能环网柜和配电网数字化的基本概念",
+                  "en": "Power distribution basics: learned the fundamentals of smart RMUs and grid digitalization through translation work"
                 }
               ]
             }
