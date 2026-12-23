@@ -383,7 +383,8 @@
   var SITE_FIELDS = [
     I("name", "名字"),
     I("tagline", "名字下方的一句话"),
-    { key: "background", label: "第 0 层背景照片", type: "image", hint: "建议横向大图，宽 2000 像素左右" },
+    { key: "background", label: "首屏照片", type: "image", hint: "建议横向照片，宽 2000 像素左右" },
+    { key: "resume", label: "简历 PDF（可选）", type: "str", placeholder: "resume.pdf 或 https://…", hint: "填了以后，首屏会显示「简历 PDF」链接；不填则显示「打印 / 存为 PDF」" },
     { key: "defaultLanguage", label: "访客默认语言", type: "select", options: [{ value: "zh", label: "中文" }, { value: "en", label: "English" }] },
     I("lastUpdated", "最后更新时间", { hint: "显示在页面底部，例如 2026.10" })
   ];
