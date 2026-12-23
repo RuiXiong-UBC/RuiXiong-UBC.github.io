@@ -127,8 +127,8 @@ window.SITE = {
               "logo": "images/Schools/UBC_sign.jpg",
               "url": "https://bme.ubc.ca/",
               "courses": {
-                "zh": "#大一\nAPSC 100 工程导论 I（3）\nAPSC 160 工程设计中的计算导论（3）\nASIA 320 中国早期史（3）\nBMEG 101 生物医学工程导论（3）\nBMEG 102 生物医学工程实验（2）\nCHEM 121 化学结构与键合（4）\nECON 102 宏观经济学原理（3）\nMATH 100 微分学及其应用（3）\nMATH 101 积分学及其应用（3）\nMATH 152 线性系统（3）\nPHYS 157 工程物理 I（3）\nPHYS 158 工程物理 II（3）\nPHYS 170 力学 I（3）\nWRDS 150 学术写作（3）\n\n#大二（在读）\nBMEG 201 生物医学工程师技术交流（3）\nBMEG 210 生物医学工程热力学（3）\nBMEG 230 生物力学 I（4）\nBMEG 245 生命的基本单元：从细胞到系统（4）\nBMEG 250 细胞生理学与生物物理学（4）\nBMEG 257 生物医学工程设计 I（4）\nBMEG 401 医疗健康解决方案经济学（3）\nCHEM 123 热力学、动力学与有机化学（4）\nCPEN 221 软件构造 I（4）\nELEC 462 微系统中的传感器与执行器（3）\nMATH 221 矩阵代数（3）\nMATH 253 多元微积分（3）\nMATH 256 微分方程（3）\nMECH 495 工业工程（3）",
-                "en": "#Year 1\nAPSC 100 Introduction to Engineering I (3)\nAPSC 160 Introduction to Computation in Engineering Design (3)\nASIA 320 History of Early China (3)\nBMEG 101 Introduction to Biomedical Engineering (3)\nBMEG 102 Biomedical Engineering Lab (2)\nCHEM 121 Structure and Bonding in Chemistry (4)\nECON 102 Principles of Macroeconomics (3)\nMATH 100 Differential Calculus with Applications (3)\nMATH 101 Integral Calculus with Applications (3)\nMATH 152 Linear Systems (3)\nPHYS 157 Introductory Physics for Engineers I (3)\nPHYS 158 Introductory Physics for Engineers II (3)\nPHYS 170 Mechanics I (3)\nWRDS 150 Writing and Research in the Disciplines (3)\n\n#Year 2 (in progress)\nBMEG 201 Technical Communication for Biomedical Engineers (3)\nBMEG 210 Thermodynamics in Biomedical Engineering (3)\nBMEG 230 Biomechanics I (4)\nBMEG 245 The Fundamental Units of Life: From Cells To Systems (4)\nBMEG 250 Cellular Physiology and Biophysics (4)\nBMEG 257 Biomedical Engineering Design I (4)\nBMEG 401 Economics of Healthcare Solutions (3)\nCHEM 123 Thermodynamics, Kinetics and Organic Chemistry (4)\nCPEN 221 Software Construction I (4)\nELEC 462 Sensors and Actuators in Microsystems (3)\nMATH 221 Matrix Algebra (3)\nMATH 253 Multivariable Calculus (3)\nMATH 256 Differential Equations (3)\nMECH 495 Industrial Engineering (3)"
+                "zh": "#大二（部分核心）\nBMEG 210 生物医学工程热力学（3）\nBMEG 230 生物力学 I（4）\nBMEG 245 生命的基本单元：从细胞到系统（4）\nBMEG 250 细胞生理学与生物物理学（4）\nBMEG 257 生物医学工程设计 I（4）\nCPEN 221 软件构造 I（4）\nELEC 462 微系统中的传感器与执行器（3）\nMECH 495 工业工程（3）\n\n#大一（部分核心）\nAPSC 100 工程导论 I（3）\nAPSC 160 工程设计中的计算导论（3）\nBMEG 101 生物医学工程导论（3）\nBMEG 102 生物医学工程实验（2）\nPHYS 157 工程物理 I（3）\nPHYS 158 工程物理 II（3）\nPHYS 170 力学 I（3）",
+                "en": "#Year 2 (Selected Core Courses)\nBMEG 210 Thermodynamics in Biomedical Engineering (3)\nBMEG 230 Biomechanics I (4)\nBMEG 245 The Fundamental Units of Life: From Cells To Systems (4)\nBMEG 250 Cellular Physiology and Biophysics (4)\nBMEG 257 Biomedical Engineering Design I (4)\nCPEN 221 Software Construction I (4)\nELEC 462 Sensors and Actuators in Microsystems (3)\nMECH 495 Industrial Engineering (3)\n\n#Year 1 (Selected Core Courses)\nAPSC 100 Introduction to Engineering I (3)\nAPSC 160 Introduction to Computation in Engineering Design (3)\nBMEG 101 Introduction to Biomedical Engineering (3)\nBMEG 102 Biomedical Engineering Lab (2)\nPHYS 157 Introductory Physics for Engineers I (3)\nPHYS 158 Introductory Physics for Engineers II (3)\nPHYS 170 Mechanics I (3)"
               }
             },
             {
@@ -148,8 +148,8 @@ window.SITE = {
               "url": "https://www.nflsxl.com/main.htm",
               "logo": "images/Schools/NFLSXC_sign.jpg",
               "courses": {
-                "zh": "AP 微观经济学\nAP 宏观经济学（考试成绩：5/5）\nAP 物理 C：力学\nAP 物理 C：电磁学（考试成绩：5/5）\nAP 英语语言与写作\nAP 微积分 BC（考试成绩：5/5）\nAP 计算机科学 A（考试成绩：5/5）\nAP 统计学",
-                "en": "AP Microeconomics\nAP Macroeconomics (Exam: 5/5)\nAP Physics C Mechanics\nAP Physics C Electricity and Magnetism (Exam: 5/5)\nAP English Language and Composition\nAP Calculus BC (Exam: 5/5)\nAP Computer Science A (Exam: 5/5)\nAP Statistics"
+                "zh": "AP 宏观经济学（考试成绩：5/5）\nAP 物理 C：电磁学（考试成绩：5/5）\nAP 微积分 BC（考试成绩：5/5）\nAP 计算机科学 A（考试成绩：5/5）\nAP 微观经济学\nAP 物理 C：力学\nAP 英语语言与写作\nAP 统计学",
+                "en": "AP Macroeconomics (Exam: 5/5)\nAP Physics C Electricity and Magnetism (Exam: 5/5)\nAP Calculus BC (Exam: 5/5)\nAP Computer Science A (Exam: 5/5)\nAP Microeconomics\nAP Physics C Mechanics\nAP English Language and Composition\nAP Statistics"
               },
               "coursesTitle": {
                 "zh": "大学先修课",
@@ -157,8 +157,8 @@ window.SITE = {
               },
               "bullets": [
                 {
-                  "zh": "托福 iBT：104/120；<b>ACT</b>：33/36",
-                  "en": "TOEFL iBT: 104/120; <b>ACT</b>: 33/36"
+                  "zh": "GPA：3.78（A-）；<b>托福 iBT</b>：104/120；<b>ACT</b>：33/36",
+                  "en": "GPA: 3.78 (A-); <b>TOEFL iBT</b>: 104/120; <b>ACT</b>: 33/36"
                 }
               ]
             }
